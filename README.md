@@ -1,5 +1,15 @@
 # Wander
 
+Indoor navigation for blind and low-vision travellers using a chest-worn iPhone, 3D Gaussian splats, A* waypoint routing, and a voice agent.
+
+![Wander backend pytest suite passing](docs/media/pytest-suite.png)
+
+**Team of 4 at Hack the North 2026. 170 pytest tests, deployed to Modal on every green push.**
+
+My part: the navigation backend, agent tools, Modal pipeline and assistant chat.
+
+[Live demo](https://wander-htn.vercel.app) | [Devpost](https://devpost.com/software/wander-hlqxz2)
+
 **Indoor navigation for blind and low-vision travellers.** Wander turns a real building into a walkable 3D map and guides a person through it using a chest-worn iPhone, live obstacle cues, and a voice agent. A sighted helper can map the building in a browser and steer from anywhere.
 
 Built at Hack the North by four people in one weekend. Not a replacement for the white cane — the layer it was never meant to cover.
