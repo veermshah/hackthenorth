@@ -1,5 +1,7 @@
 # Wander
 
+[Watch the demo video](https://youtu.be/dpRFTkP-LS0)
+
 **Indoor navigation for blind and low-vision travellers.** Wander turns a real building into a walkable 3D map and guides a person through it using a chest-worn iPhone, live obstacle cues, and a voice agent. A sighted helper can map the building in a browser and steer from anywhere.
 
 Built at Hack the North by four people in one weekend. Not a replacement for the white cane — the layer it was never meant to cover.
